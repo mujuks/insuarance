@@ -26,8 +26,8 @@ function writeUsers(list: User[]): void {
 
 export function seedDemoUser(): void {
   const list = readUsers();
-  if (!list.some((u) => u.email === "demo@royalshield.co.ke")) {
-    list.push({ name: "Demo Client", email: "demo@royalshield.co.ke", password: "demo123" });
+  if (!list.some((u) => u.email === "demo@lipainsurance.co.ke")) {
+    list.push({ name: "Demo Client", email: "demo@lipainsurance.co.ke", password: "demo123" });
     writeUsers(list);
   }
 }
@@ -50,7 +50,7 @@ export function clearSession(): void {
 
 export function signIn(email: string, password: string): { ok: boolean; error?: string; user?: User } {
   const user = readUsers().find((u) => u.email === email && u.password === password);
-  if (!user) return { ok: false, error: "Incorrect email or password. Try demo@royalshield.co.ke / demo123." };
+  if (!user) return { ok: false, error: "Incorrect email or password. Try demo@lipainsurance.co.ke / demo123." };
   setSession({ name: user.name, email: user.email });
   return { ok: true, user };
 }

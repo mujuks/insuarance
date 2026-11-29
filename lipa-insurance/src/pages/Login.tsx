@@ -216,7 +216,7 @@ export default function Login() {
 
           {mode === "signin" && (
             <p className="mt-4 rounded-xl bg-royal-mist px-4 py-2.5 text-center text-[0.8rem] text-muted">
-              Demo: <b className="text-ink">demo@royalshield.co.ke</b> / <b className="text-ink">demo123</b>
+              Demo: <b className="text-ink">demo@lipainsurance.co.ke</b> / <b className="text-ink">demo123</b>
             </p>
           )}
 

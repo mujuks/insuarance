@@ -190,7 +190,7 @@ export default function Terms() {
               <ul className="mb-4 list-disc space-y-1.5 pl-6 text-ink2">
                 <li>
                   <b>Step 1</b> — Write to the Compliance Officer, Lipa Insurance Agency,
-                  Nairobi, Kenya, or email complaints@royalshield.co.ke. We acknowledge within{" "}
+                  Nairobi, Kenya, or email complaints@lipainsurance.co.ke. We acknowledge within{" "}
                   <b>3 working days</b> and resolve within <b>14 working days</b>.
                 </li>
                 <li>
@@ -220,8 +220,8 @@ export default function Terms() {
               <div className="decl-box mt-10">
                 <b>Contact for anything in these Terms</b>
                 Compliance Officer · Lipa Insurance Agency · Nairobi, Kenya ·{" "}
-                <a href="mailto:compliance@royalshield.co.ke" className="text-royal">
-                  compliance@royalshield.co.ke
+                <a href="mailto:compliance@lipainsurance.co.ke" className="text-royal">
+                  compliance@lipainsurance.co.ke
                 </a>{" "}
                 · +254 712 661 514
               </div>
