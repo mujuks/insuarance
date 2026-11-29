@@ -155,5 +155,5 @@ export const CLAIM_CONTACTS: readonly {
 }[] = [
   { label: "Agency claims support", value: "+254 712 661 514", href: "tel:+254712661514" },
   { label: "WhatsApp claims line", value: "Message us", href: "https://wa.me/254712661514" },
-  { label: "Email", value: "claims@royalshield.co.ke", href: "mailto:claims@royalshield.co.ke" },
+  { label: "Email", value: "lipainsurance.co.ke", href: "https://lipainsurance.co.ke" },
 ] as const;
