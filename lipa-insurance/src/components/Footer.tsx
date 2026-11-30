@@ -137,6 +137,11 @@ export default function Footer({ compact = false }: FooterProps): React.JSX.Elem
               </li>
               <li>
                 ✉️{" "}
+                <a href="mailto:info@lipainsurance.co.ke" className="hover:text-white">
+                  info@lipainsurance.co.ke
+                </a>
+              </li>
+              <li>
                 <a href="https://lipainsurance.co.ke" className="hover:text-white">
                   lipainsurance.co.ke
                 </a>

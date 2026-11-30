@@ -11,9 +11,12 @@ export default function Contact(): React.JSX.Element {
         </div>
       </section>
       <section className="py-14 sm:py-18">
-        <div className="container-x grid gap-5 md:grid-cols-3">
+        <div className="container-x grid gap-5 md:grid-cols-2 xl:grid-cols-4">
           <a className="rounded-2xl border border-line bg-white p-6 shadow-sm" href="tel:+254712661514">
             <span className="chip chip-blue mb-4">Call us</span><h2 className="mb-2 text-xl">+254 712 661 514</h2><p className="mb-0 text-sm text-muted">Speak with our agency team.</p>
+          </a>
+          <a className="rounded-2xl border border-line bg-white p-6 shadow-sm transition hover:border-royal" href="mailto:info@lipainsurance.co.ke">
+            <span className="chip chip-blue mb-4">Email us</span><h2 className="mb-2 whitespace-nowrap text-base sm:text-lg">info@lipainsurance.co.ke</h2><p className="mb-0 text-sm text-muted">Send us your insurance enquiry.</p>
           </a>
           <a className="rounded-2xl border border-line bg-white p-6 shadow-sm transition hover:border-success" href="https://wa.me/254712661514" target="_blank" rel="noreferrer noopener" aria-label="Chat with Lipa Insurance Agency on WhatsApp at +254 712 661 514">
             <span className="mb-4 inline-flex items-center gap-2 rounded-full bg-[#e8f7ef] px-3 py-1.5 text-sm font-bold text-[#16894b]">
