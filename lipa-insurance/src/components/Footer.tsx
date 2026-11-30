@@ -142,11 +142,6 @@ export default function Footer({ compact = false }: FooterProps): React.JSX.Elem
                 </a>
               </li>
               <li>
-                <a href="https://lipainsurance.co.ke" className="hover:text-white">
-                  lipainsurance.co.ke
-                </a>
-              </li>
-              <li>
                 💬{" "}
                 <a href="https://wa.me/254712661514" className="hover:text-white">
                   WhatsApp us
